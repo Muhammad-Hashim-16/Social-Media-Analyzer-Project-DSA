@@ -74,4 +74,4 @@ cd src
 ./trend
 ```
 
-*(On Windows PowerShell, run `.\trend.exe`.)*
+*(On Windows PowerShell (PS), run `.\trend.exe`.)*
